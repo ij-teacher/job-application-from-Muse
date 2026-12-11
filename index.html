@@ -238,7 +238,7 @@ document.querySelectorAll('[data-quiz]').forEach(function(quiz){
       btn.classList.add('selected');
     });
   });
-  var button=quiz.parentElement.querySelector('.check');
+  var button=quiz.nextElementSibling?quiz.nextElementSibling.querySelector('.check'):null;
   if(!button) return;
   button.addEventListener('click',function(){
     var questions=quiz.querySelectorAll('.q'), score=0;
